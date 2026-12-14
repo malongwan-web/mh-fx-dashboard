@@ -1,39 +1,39 @@
 {
   "source_url": "https://www.busanbank.co.kr/ib20/mnu/CMNCMN006001000",
-  "rate_date": "2026-12-11",
+  "rate_date": "2026-12-14",
   "round_no": 1,
   "rates": [
     {
-      "rate_date": "2026-12-11",
+      "rate_date": "2026-12-14",
       "currency": "USD",
       "unit": 1,
-      "base_rate": "1319.60",
+      "base_rate": "1331.50",
       "round_no": 1,
-      "announced_at": "2026-12-11T08:31:30+09:00"
+      "announced_at": "2026-12-14T08:19:06+09:00"
     },
     {
-      "rate_date": "2026-12-11",
+      "rate_date": "2026-12-14",
       "currency": "JPY",
       "unit": 100,
-      "base_rate": "816.53",
+      "base_rate": "824.82",
       "round_no": 1,
-      "announced_at": "2026-12-11T08:31:30+09:00"
+      "announced_at": "2026-12-14T08:19:06+09:00"
     },
     {
-      "rate_date": "2026-12-11",
+      "rate_date": "2026-12-14",
       "currency": "EUR",
       "unit": 1,
-      "base_rate": "1420.29",
+      "base_rate": "1436.42",
       "round_no": 1,
-      "announced_at": "2026-12-11T08:31:30+09:00"
+      "announced_at": "2026-12-14T08:19:06+09:00"
     },
     {
-      "rate_date": "2026-12-11",
+      "rate_date": "2026-12-14",
       "currency": "CNY",
       "unit": 1,
-      "base_rate": "197.73",
+      "base_rate": "199.39",
       "round_no": 1,
-      "announced_at": "2026-12-11T08:31:30+09:00"
+      "announced_at": "2026-12-14T08:19:06+09:00"
     }
   ]
 }
